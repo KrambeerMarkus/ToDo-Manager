@@ -1,0 +1,4 @@
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.GeneratedMSBuildEditorConfig.editorconfig
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.AssemblyInfoInputs.cache
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.AssemblyInfo.cs
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.csproj.CoreCompileInputs.cache
