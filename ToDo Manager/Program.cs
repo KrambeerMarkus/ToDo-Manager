@@ -2,7 +2,7 @@
 
 class Kategorie
 {
-    string Name
+    string Name;
 }
 
 class Aufgabe
