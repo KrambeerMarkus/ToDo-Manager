@@ -8,19 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\KrambeerMark09.bkdh\\.nuget\\packages\\": {}
+    "C:\\Users\\Akawadmoha13\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "\\\\bkdh-fs01\\BKDHstudentsroot\\KrambeerMark09\\Documents\\Fächer\\Software\\Abschlussprojekt (ToDo-Manager)\\2026_07_10\\ToDo Manager\\ToDo Manager\\ToDo Manager.csproj",
+      "projectUniqueName": "\\\\bkdh-fs01\\BKDHstudentsroot\\AkawadMoha13\\Documents\\Schule\\SO\\ToDo-Manager\\ToDo Manager\\ToDo Manager.csproj",
       "projectName": "ToDo Manager",
-      "projectPath": "\\\\bkdh-fs01\\BKDHstudentsroot\\KrambeerMark09\\Documents\\Fächer\\Software\\Abschlussprojekt (ToDo-Manager)\\2026_07_10\\ToDo Manager\\ToDo Manager\\ToDo Manager.csproj",
-      "packagesPath": "C:\\Users\\KrambeerMark09.bkdh\\.nuget\\packages\\",
-      "outputPath": "\\\\bkdh-fs01\\BKDHstudentsroot\\KrambeerMark09\\Documents\\Fächer\\Software\\Abschlussprojekt (ToDo-Manager)\\2026_07_10\\ToDo Manager\\ToDo Manager\\obj\\",
+      "projectPath": "\\\\bkdh-fs01\\BKDHstudentsroot\\AkawadMoha13\\Documents\\Schule\\SO\\ToDo-Manager\\ToDo Manager\\ToDo Manager.csproj",
+      "packagesPath": "C:\\Users\\Akawadmoha13\\.nuget\\packages\\",
+      "outputPath": "\\\\bkdh-fs01\\BKDHstudentsroot\\AkawadMoha13\\Documents\\Schule\\SO\\ToDo-Manager\\ToDo Manager\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\KrambeerMark09.bkdh\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Akawadmoha13\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
