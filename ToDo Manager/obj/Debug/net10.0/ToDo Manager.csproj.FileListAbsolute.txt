@@ -2,3 +2,14 @@
 \\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.AssemblyInfoInputs.cache
 \\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.AssemblyInfo.cs
 \\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.csproj.CoreCompileInputs.cache
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\bin\Debug\net10.0\ToDo Manager.exe
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\bin\Debug\net10.0\ToDo Manager.deps.json
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\bin\Debug\net10.0\ToDo Manager.runtimeconfig.json
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\bin\Debug\net10.0\ToDo Manager.dll
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\bin\Debug\net10.0\ToDo Manager.pdb
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.sourcelink.json
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.dll
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\refint\ToDo Manager.dll
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.pdb
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ToDo Manager.genruntimeconfig.cache
+\\bkdh-fs01\BKDHstudentsroot\KrambeerMark09\Documents\Fächer\Software\Abschlussprojekt (ToDo-Manager)\2026_07_10\ToDo Manager\ToDo Manager\obj\Debug\net10.0\ref\ToDo Manager.dll
